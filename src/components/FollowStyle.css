@@ -1,0 +1,118 @@
+.theFollowUp{
+  width: 100%;
+  height: 65vh;
+  background: #0C0F1C;
+  border: 1px solid #21262D;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wrapper_content{
+  width: 85%;
+  height: 100%;
+  border: 1px solid #21262D;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.writeUp{
+  width: 60%;
+  height: 100%;
+  border-right: 1px solid #21262D;
+  display: flex;
+}
+
+.writeUp nav{
+  margin-top: 60px;
+  margin-left: 40px;
+  width: 85%;
+  height: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.writeUp nav h3{
+  font-size: 30px;
+  font-weight: bold;
+  color: white;
+}
+
+.writeUp nav h3 span{
+  color: #8B949E;
+}
+
+.writeUp nav a{
+  font-size: 20px;
+}
+
+.writeUp2{
+  width: 40%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.firstPart{
+  width: 100%;
+  height: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #21262D;
+}
+
+.firstPart nav{
+  width: 80%;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.firstPart nav h3{
+  font-size: 28px;
+  color: white;
+}
+
+.firstPart nav p{
+  font-size: 18px;
+  color: #8B949E;
+}
+
+.firstPart nav a{
+  font-size: 20px;
+}
+
+.secondPart{
+  width: 100%;
+  height: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.secondPart nav{
+  width: 80%;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.secondPart nav h3{
+  font-size: 28px;
+  color: white;
+}
+
+.secondPart nav p{
+  font-size: 18px;
+  color: #8B949E;
+}
+
+.secondPart nav a{
+  font-size: 20px;
+}

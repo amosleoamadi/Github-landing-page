@@ -1,0 +1,47 @@
+.Home{
+  width: 100%;
+  height: 50vh;
+  background: #0C0F1C;
+  border: 1px solid #21262D;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.basic_writeUp{
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.basic_writeUp nav{
+  width: 80%;
+  height: 40%;
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  justify-content: center;
+  gap: 15px;
+}
+
+.basic_writeUp nav h3{
+  color: green;
+  font-size: 30px;
+}
+
+.up{
+  color: white;
+  font-size: 25px;
+}
+
+.basic_down h5{
+  color: white;
+  font-size: 20px;
+}
+
+.down{
+  font-size: 15px;
+  color: rgb(84, 82, 82);
+}
